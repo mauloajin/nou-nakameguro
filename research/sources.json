@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "reason": "親がGoogle Maps公開名/NAPを別途確認",
+    "csvName": "nou 中目黒｜フレンチビストロ×パスタ",
+    "weeklyHours": {
+      "日曜日の営業時間": "17:00-23:00",
+      "月曜日の営業時間": "17:00-23:00",
+      "火曜日の営業時間": "17:00-23:00",
+      "水曜日の営業時間": "17:00-23:00",
+      "木曜日の営業時間": "17:00-23:00",
+      "金曜日の営業時間": "17:00-24:00",
+      "土曜日の営業時間": "17:00-24:00"
+    },
+    "source": "https://www.google.com/maps?cid=10517706515673664893",
+    "method": "Direct public Google Maps verification",
+    "checkedDate": "2026-12-03",
+    "publicName": "nou 中目黒｜フレンチビストロ×パスタ"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=10517706515673664893",
+    "https://tabelog.com/tokyo/A1317/A131701/13247964/",
+    "https://www.instagram.com/nou_nakameguro/"
+  ],
+  "photoSource": {
+    "folder": "1SyIW1LgQiJyPcPSSqAK8EBzjpMPlHKN-",
+    "hero": {
+      "driveId": "1YlFAq0vLCz9psrlUyO1XvcHFizYDv4Tg",
+      "title": "IMG_9771.PNG",
+      "width": 1179,
+      "height": 783
+    },
+    "detail": {
+      "driveId": "1a6KMb6UFLjgY-R6LyQv1LXHuiiUqUe3y",
+      "title": "IMG_9772.PNG",
+      "width": 1179,
+      "height": 782
+    }
+  },
+  "omissions": [
+    "食べログ通常時間は全日23時だがGoogle CSV金土24時を優先。予約プラン名nou/HaNaReを区別する。"
+  ]
+}
